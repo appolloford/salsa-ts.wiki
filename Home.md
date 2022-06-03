@@ -16,14 +16,28 @@ In the following section, we will describe how the functions provide by the tool
 
 ## Usage
 
+TBD
+
 ### Upload data
+
+TBD
 
 ### Zoom
 
+TBD
+
 ### Baseline fitting
+
+TBD
 
 #### Select baseline points
 
+TBD
+
 #### Fit baseline and subtraction
 
+TBD
+
 #### Clean results
+
+TBD
