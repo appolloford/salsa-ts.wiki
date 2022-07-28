@@ -14,6 +14,12 @@ However, these tools rely on Java and MATLAB, and have trouble to distribute. Sa
 
 In the following section, we will describe how the functions provide by the tool.
 
+## Quickstart
+
+In this section, we will have a quick tutorial to reproduce the following image.
+
+[[/images/quickstart.png|An example of salsa-ts analysis]]
+
 ## Usage
 
 TBD
