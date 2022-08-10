@@ -1,6 +1,6 @@
-# Welcome to the salsa-ts wiki!
+# Welcome to the SalsaTS wiki!
 
-Salsa-ts is an web application developed for analyzing the observational data from the [SALSA Onsala radio telescope](https://liv.oso.chalmers.se/salsa/). This document will describe how to use the tool. To use it, please visit [https://appolloford.github.io/salsa-ts/](https://appolloford.github.io/salsa-ts/).
+SalsaTS is an web application developed for analyzing the observational data from the [SALSA Onsala radio telescope](https://liv.oso.chalmers.se/salsa/). This document will describe how to use the tool. To use it, please visit [https://appolloford.github.io/salsa-ts/](https://appolloford.github.io/salsa-ts/).
 
 ## Introduction
 
@@ -10,20 +10,21 @@ There was two tools developed before:
 > - Salsa-J: a software package that is used to reduce spectral data from the SALSA telescopes, but can also be used as a simple image editor and processor. A spectral module with functionality to reduce SALSA data is available. The main advantage of SalsaJ is its easy- to-use point-and-click interface. The main disadvantage is that reducing many spectra can be tedious. SalsaJ can be downloaded at the SALSA website. SalsaJ was developed for the European Hands-On Universe (EU-HOU) project, an education project aimed to provide interesting exercises in the field of astronomy for high school students.
 > - SalsaSpectrum is a data reduction environment written in the popular mathematical soft- ware Matlab - aimed for reduction of data from SALSA Onsala, developed by Daniel Dahlin.
 
-However, these tools rely on Java and MATLAB, and have trouble to distribute. Salsa-ts is then developed as a web application and deployed on Github pages to make sure users can access the website from anywhere.
+However, these tools rely on Java and MATLAB, and have trouble to distribute. SalsaTS is then developed as a web application and deployed on Github pages to make sure users can access the website from anywhere.
 
-In the following section, we will describe how the functions provide by the tool.
+In the next chapter, we will introduce the new graphic user interface.
 
-## Quickstart
+## Graphic User Interface
+### Quickstart
 
 In this section, we will show the basic usage by reproducing the following image:
-[[/images/quickstart/quickstart_12.png|An example of salsa-ts analysis]]
+[[/images/quickstart/quickstart_12.png|An example of analysis]]
 
-1. To start, connect to the [salsa-ts](https://appolloford.github.io/salsa-ts/) website. You will see the blank page:
+1. To start, connect to the [SalsaTS](https://appolloford.github.io/salsa-ts/) website. You will see the blank page:
 [[/images/quickstart/quickstart_0.png]]
 2. Upload a fits file got from SALSA observations by click the `Upload` button on the top left.
 [[/images/quickstart/quickstart_1.png]]
-3. You will see the profile plooted on the screen.
+3. You will see the spectrum displayed on the screen.
 [[/images/quickstart/quickstart_2.png]]
 4. Click the selecting button to start the selection of baseline points. The shadow shows the range chosen by cursor dragging.
 [[/images/quickstart/quickstart_3.1.png]]
@@ -41,38 +42,37 @@ In this section, we will show the basic usage by reproducing the following image
 [[/images/quickstart/quickstart_12.png]]
 
 
+### Components
 
+[[/images/quickstart/quickstart_2.1.png]]
 
+1. File Uploader: Upload files to the application. Although the application is opened in browser, the backend is executed locally. The file will not be uploaded to any server. Currently, you can only open one file at a time.
 
+2. Help: External link to this page.
 
+3. Spectrum Renderer: Display the spectrum profile. The title shows the filename and the subtitle shows the coordinates. The menu has the options of file saving (Highcharts built-in functions).
 
+4. Cursor Actions: Set the action done by dragging cursor on the profile. Currently there are three modes: zoom, selecting baseline points, and drawing rectangles for constrainting gaussian fitting. Default is zoom. 
 
-## Usage
+5. Baseline Options (from left to right): 
+    - baseline subtraction: display the spectrum that has subtracted the baseline
+    - baseline fitting: fit baseline (only once). If more points are added, users have to click the button to update the baseline result.
+    - clean: clean the selected baseline points and baseline
 
-TBD
+6. Gaussian Options (from left to right):
+    - gaussian fitting: fit gaussian. If the button is pressed, it will keep the result updated when more constraints/peaks are added.
+    - number of peaks: set the number of peaks users would like to fit to the spectrum. Default is 0.
+    - clean: clean all the constraints and the fitted gaussians.
 
-### Upload data
+7. X-axis unit: set the x-axis unit of the spectrum.
 
-TBD
+8. Cursor Information Tab: show the cursor position.
 
-### Zoom
+9. Baseline Information Tab: show the table of the points selected for baseline fitting
 
-TBD
-
-### Baseline fitting
-
-TBD
-
-#### Select baseline points
-
-TBD
-
-#### Fit baseline and subtraction
-
-TBD
-
-#### Clean results
-
-TBD
+10. Gaussian Information Tab: show the table of the rectangles drawn on the profile.
 
 ## Development
+
+TBD
+
