@@ -76,7 +76,13 @@ In this section, we will show the basic usage by reproducing the following image
 
 TBD
 
-## Issue Report
+## Issues
 
-Feel free to open an [issue on github](https://github.com/appolloford/salsa-ts/issues) if you have any question or find any bug. If you have any trouble with github, you can also choose sending a mail to [Chia-Jung Hsu](mailto:chiajung@chalmers.se).
+### How to report bugs and problems
+
+**If you find something that seems strange or doesn't work, please tell us.**
+
+You can report problems in two ways:
+(1) Feel free to open an [issue on github](https://github.com/appolloford/salsa-ts/issues)
+(2) You can also choose to send a mail to Chia-Jung Hsu [(chiajung@chalmers.se)](mailto:chiajung@chalmers.se).
 
