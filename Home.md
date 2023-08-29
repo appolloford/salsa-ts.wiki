@@ -22,7 +22,7 @@ In this section, we will show the basic usage by reproducing the following image
 
 1. To start, connect to the [SalsaTS](https://appolloford.github.io/salsa-ts/) website. You will see the blank page:
 [[/images/quickstart/quickstart_0.png]]
-2. Upload a fits file got from SALSA observations by click the `Upload` button on the top left. If you see the button is disabled, please wait for a few seconds. The website is loading some required tools. If you need a sample fits file, please check the tests folder of the repository.
+2. Upload a fits file from SALSA observations by clicking the `Upload` button on the top left. If you see the button is disabled, please wait for a few seconds. The website is loading some required tools. If you need a sample fits file, please check the tests folder of the repository.
 [[/images/quickstart/quickstart_1.png]]
 3. You will see the spectrum displayed on the screen.
 [[/images/quickstart/quickstart_2.png]]
